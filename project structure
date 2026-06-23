@@ -1,0 +1,21 @@
+InterviewAce-AI
+│
+├── frontend
+│   └── index.html
+│
+├── backend
+│   └── app.py
+│
+├── data
+│   └── sample.txt
+│
+├── models
+│   └── model.txt
+│
+├── docs
+│   └── project_plan.md
+│
+├── screenshots
+│   └── readme.txt
+│
+└── README.md
