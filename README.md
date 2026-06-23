@@ -1,2 +1,10 @@
-Many students struggle to prepare for interviews because they don't receive personalized feedback. This project provides AI-powered mock interviews, 
-answer evaluation, skill-gap analysis, and preparation recommendations.
+# InterviewAce AI
+
+An AI-powered interview preparation platform that helps students practice interviews, receive feedback, identify skill gaps, and improve placement readiness.
+
+## Features
+- Role-based interview questions
+- Answer evaluation
+- Interview score
+- Skill gap analysis
+- Personalized recommendations
